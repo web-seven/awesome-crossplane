@@ -61,6 +61,7 @@ Contributions are most welcome!
 This list is just getting started, please contribute to make it super awesome.
 
 Check out the [Contributing Guidelines](https://github.com/web-seven/awesome-crossplane/blob/master/CONTRIBUTING.md).
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 
 License
